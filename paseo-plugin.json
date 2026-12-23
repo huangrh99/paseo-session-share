@@ -1,0 +1,10 @@
+{
+  "id": "session-share",
+  "name": "Session Share",
+  "description": "Share a single live Paseo conversation (read-only or collaborative) with teammates over end-to-end encryption without exposing your host.",
+  "icon": "assets/icon.png",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.21.2"
+  }
+}
